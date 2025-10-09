@@ -1,0 +1,43 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1752590611881
+  modified: 1752590611881
+  description: ""
+collection:
+  - url: https://secure.darkwebid.com/services/compromise.json
+    name: DarkWebID
+    meta:
+      id: req_0dab736a316940a499e075072bf54183
+      created: 1752590627909
+      modified: 1752594188089
+      isPrivate: false
+      description: ""
+      sortKey: -1752590627909
+    method: GET
+    parameters:
+      - id: pair_f9caf9b2ad734006840a1558ebe54304
+        name: organization[]
+        value: <org_id>
+        description: ""
+        disabled: false
+        type: text
+        multiline: false
+    headers:
+      - name: User-Agent
+        value: insomnia/11.3.0
+    authentication:
+      type: basic
+      useISO88591: false
+      disabled: false
+      username: <username>
+      password: <password>
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true

@@ -1,0 +1,86 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1752590611881
+  modified: 1752590611881
+  description: ""
+collection:
+  - name: Augmentt
+    meta:
+      id: fld_6416a0a07c3241d29b924f638b517050
+      created: 1759972709253
+      modified: 1759972797109
+      sortKey: -1759972709253
+      description: ""
+    children:
+      - url: https://api.augmentt.com/v1/reports/posture/48831
+        name: Augmentt - Posture Report
+        meta:
+          id: req_2f02e0eaa4624543a5d6ac239e2e1771
+          created: 1753130668505
+          modified: 1759972833325
+          isPrivate: false
+          description: ""
+          sortKey: -1759972715534
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.3.0
+            id: pair_99747a7be4e046549a807532300855bc
+            disabled: true
+          - id: pair_7198ec2c84f7478bb15637e070b24997
+            name: AccessKeyId
+            value: <access key>
+            description: ""
+            disabled: false
+          - id: pair_c1d7a55ee66444a28cadc47f15e9f75e
+            name: AccessKeySecret
+            value: <secret>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://api.augmentt.com/v1/customers
+        name: Augmentt - Customers
+        meta:
+          id: req_53f14d3649a84fe3af7e1b7e26537416
+          created: 1753195288970
+          modified: 1759972821533
+          isPrivate: false
+          description: ""
+          sortKey: -1759972715634
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.3.0
+            id: pair_99747a7be4e046549a807532300855bc
+            disabled: true
+          - id: pair_7198ec2c84f7478bb15637e070b24997
+            name: AccessKeyId
+            value: <access key>
+            description: ""
+            disabled: false
+          - id: pair_c1d7a55ee66444a28cadc47f15e9f75e
+            name: AccessKeySecret
+            value: <secret>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true

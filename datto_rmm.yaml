@@ -1,0 +1,159 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1752590611881
+  modified: 1752590611881
+  description: ""
+collection:
+  - name: Datto RMM
+    meta:
+      id: fld_251d7fed9ffe45cda688a54d8618cfec
+      created: 1754688845534
+      modified: 1759970925164
+      sortKey: -1754688845534
+      description: ""
+    children:
+      - url: https://zinfandel-api.centrastage.net/api/v2/account/devices
+        name: Devices
+        meta:
+          id: req_b06c4026d1ee49a2ab4bb48dfd674f06
+          created: 1754688848393
+          modified: 1759970980833
+          isPrivate: false
+          description: ""
+          sortKey: -1754688848393
+        method: GET
+        parameters:
+          - id: pair_f51aab9626f2499db2caea603a82f3af
+            name: siteName
+            value: Site
+            description: ""
+            disabled: true
+          - id: pair_1f70a2fa5cbc42ee9a91d4738825792b
+            name: deviceType
+            value: Server
+            description: ""
+            disabled: false
+          - id: pair_17963b4a9cfa4712a75ea90748f41012
+            name: deviceUid
+            value: "202335"
+            description: ""
+            disabled: true
+          - id: pair_8813e631c4a44d90af280d7faf09cedf
+            name: hostname
+            value: AIOIC-
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/11.4.0
+        authentication:
+          type: oauth2
+          grantType: authorization_code
+          authorizationUrl: https://zinfandel-api.centrastage.net/auth/oauth/authorize
+          accessTokenUrl: https://zinfandel-api.centrastage.net/auth/oauth/token
+          clientId: public-client
+          clientSecret: public
+          disabled: false
+          redirectUrl: https://zinfandel-api.centrastage.net/auth/oauth/token
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://zinfandel-api.centrastage.net/api/v2/device/3864261f-f626-70de-5443-09be21644c9e
+        name: Device
+        meta:
+          id: req_206e2d1eb6e6435182c89a045513c41f
+          created: 1757120144362
+          modified: 1758319457101
+          isPrivate: false
+          description: ""
+          sortKey: -1754218099988
+        method: GET
+        parameters:
+          - id: pair_f51aab9626f2499db2caea603a82f3af
+            name: siteName
+            value: Site
+            description: ""
+            disabled: true
+          - id: pair_1f70a2fa5cbc42ee9a91d4738825792b
+            name: deviceType
+            value: Server
+            description: ""
+            disabled: true
+          - id: pair_17963b4a9cfa4712a75ea90748f41012
+            name: deviceUid
+            value: "201133"
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/11.4.0
+        authentication:
+          type: oauth2
+          grantType: authorization_code
+          authorizationUrl: https://zinfandel-api.centrastage.net/auth/oauth/authorize
+          accessTokenUrl: https://zinfandel-api.centrastage.net/auth/oauth/token
+          clientId: public-client
+          clientSecret: public
+          disabled: false
+          redirectUrl: https://zinfandel-api.centrastage.net/auth/oauth/token
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://zinfandel-api.centrastage.net/api/v2/audit/device/3864261f-f626-70de-5443-09be21644c9e
+        name: System
+        meta:
+          id: req_d6d8c0b7d5f6454f9e0c3fb1c351fcca
+          created: 1757120746824
+          modified: 1758319455390
+          isPrivate: false
+          description: ""
+          sortKey: -1753982725785.5
+        method: GET
+        parameters:
+          - id: pair_f51aab9626f2499db2caea603a82f3af
+            name: siteName
+            value: Site
+            description: ""
+            disabled: true
+          - id: pair_1f70a2fa5cbc42ee9a91d4738825792b
+            name: deviceType
+            value: Server
+            description: ""
+            disabled: true
+          - id: pair_17963b4a9cfa4712a75ea90748f41012
+            name: deviceUid
+            value: "201133"
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/11.4.0
+        authentication:
+          type: oauth2
+          grantType: authorization_code
+          authorizationUrl: https://zinfandel-api.centrastage.net/auth/oauth/authorize
+          accessTokenUrl: https://zinfandel-api.centrastage.net/auth/oauth/token
+          clientId: public-client
+          clientSecret: public
+          disabled: false
+          redirectUrl: https://zinfandel-api.centrastage.net/auth/oauth/token
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true

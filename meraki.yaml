@@ -1,0 +1,75 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1752590611881
+  modified: 1752590611881
+  description: ""
+collection:
+  - name: Meraki
+    meta:
+      id: fld_15e5971494614a0eac7ee868ceff54e5
+      created: 1755050394431
+      modified: 1757166559094
+      sortKey: -1755050394431
+      description: ""
+    children:
+      - url: https://api.meraki.com/api/v1/organizations/827054/networks
+        name: Get Networks
+        meta:
+          id: req_d8463fb1a2f8496e92748e32a8be1dd9
+          created: 1755050397625
+          modified: 1759933910538
+          isPrivate: false
+          description: ""
+          sortKey: -1755050397625
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.4.0
+        authentication:
+          type: bearer
+          token: <token>
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://api.meraki.com/api/v1/networks/L_730709039540870057/traffic
+        name: Get Events
+        meta:
+          id: req_1f4bd6d578f94cfe9d0db02ff6062f51
+          created: 1755051056897
+          modified: 1759933902538
+          isPrivate: false
+          description: ""
+          sortKey: -1754869623009
+        method: GET
+        parameters:
+          - id: pair_929cf0281e924002beaf4439ccb78d77
+            name: productType
+            value: campusGateway
+            description: ""
+            disabled: true
+          - id: pair_5ac5f9a7af8d41299fd0ae349494fb6f
+            name: timespan
+            value: "7200"
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/11.4.0
+        authentication:
+          type: bearer
+          token: <token>
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true

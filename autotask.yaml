@@ -1,0 +1,234 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1752590611881
+  modified: 1752590611881
+  description: ""
+collection:
+  - name: Autotask
+    meta:
+      id: fld_1e21123bf31e4fb888bd9f519da75b86
+      created: 1755281528445
+      modified: 1759972791868
+      sortKey: -1755281528445
+      description: ""
+    children:
+      - url: https://webservices5.autotask.net/atservicesrest/v1.0/Tickets/query
+        name: Ticket Query
+        meta:
+          id: req_07ab06c3864b4f9f9390330bbd3bfef5
+          created: 1752802921848
+          modified: 1759972846157
+          isPrivate: false
+          description: ""
+          sortKey: -1755281537002
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "MaxRecords": 10,
+              "IncludeFields": [],
+              "Filter": [
+                {
+                  "op": "gt",
+                  "field": "id",
+                  "value": 0,
+                  "udf": false,
+                  "items": []
+                }
+              ]
+            }
+        parameters:
+          - id: pair_62024a061578492594641ab95e75ad1e
+            name: paging
+            value: '{"pageSize":500,"previousIds":[1],"nextIds":[604]}'
+            description: ""
+            disabled: true
+        headers:
+          - name: Content-Type
+            value: application/json
+            id: pair_3cb21aba34d54cf19876036483bc17e6
+          - name: User-Agent
+            value: insomnia/11.3.0
+            id: pair_0726cc6132f644f6bd5877a4ec53605c
+          - id: pair_97ccab25342848d1887563fbbd76bc92
+            name: Username
+            value: <user>@<domain>
+            description: ""
+            disabled: false
+          - id: pair_fe5599ec81254570892cb6d9ebc9d7b6
+            name: Secret
+            value: <secret>
+            description: ""
+            disabled: false
+          - id: pair_4e966d7ccf0a4b6f9499156631bbbc21
+            name: APIIntegrationcode
+            value: <code>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://webservices5.autotask.net/atservicesrest/v1.0/Tickets/query
+        name: Customers
+        meta:
+          id: req_aea036ccdf364edcba4b0505600b6460
+          created: 1753660085339
+          modified: 1759972780955
+          isPrivate: false
+          description: ""
+          sortKey: -1755281536902
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "MaxRecords": 10,
+              "IncludeFields": [],
+              "Filter": [
+                {
+                  "op": "gt",
+                  "field": "id",
+                  "value": 0,
+                  "udf": false,
+                  "items": []
+                }
+              ]
+            }
+        parameters:
+          - id: pair_62024a061578492594641ab95e75ad1e
+            name: paging
+            value: '{"pageSize":500,"previousIds":[1],"nextIds":[604]}'
+            description: ""
+            disabled: true
+        headers:
+          - name: Content-Type
+            value: application/json
+            id: pair_0116d773dc174c12b214db29fe229a8b
+          - name: User-Agent
+            value: insomnia/11.3.0
+            id: pair_0726cc6132f644f6bd5877a4ec53605c
+          - id: pair_97ccab25342848d1887563fbbd76bc92
+            name: Username
+            value: <user>@<domain>
+            description: ""
+            disabled: false
+          - id: pair_fe5599ec81254570892cb6d9ebc9d7b6
+            name: Secret
+            value: <secret>
+            description: ""
+            disabled: false
+          - id: pair_4e966d7ccf0a4b6f9499156631bbbc21
+            name: APIIntegrationcode
+            value: <code>
+            description: ""
+            disabled: false
+        authentication:
+          type: basic
+          useISO88591: false
+          disabled: true
+          username: <username>
+          password: <password>
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://webservices5.autotask.net/atservicesrest/v1.0/TicketCategories/query
+        name: Get Queues
+        meta:
+          id: req_9b2ea825a0314835820db0a433feee58
+          created: 1755281507655
+          modified: 1759933733471
+          isPrivate: false
+          description: ""
+          sortKey: -1755281536702
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "MaxRecords": 10,
+              "IncludeFields": [],
+              "Filter": [
+                {
+                  "op": "gt",
+                  "field": "id",
+                  "value": 0,
+                  "udf": false,
+                  "items": []
+                }
+              ]
+            }
+        parameters:
+          - id: pair_62024a061578492594641ab95e75ad1e
+            name: paging
+            value: '{"pageSize":500,"previousIds":[1],"nextIds":[604]}'
+            description: ""
+            disabled: true
+          - id: pair_a69d1ebb66174e0ba841753dead4e9a2
+            name: search
+            value: "*"
+            description: ""
+            disabled: true
+          - id: pair_5b639cb6cd744141a7d9b2bbff82219f
+            name: ApiIntegrationCode
+            value: COZFFJDBOWEUBUGDKMHNIJLGSUF
+            description: ""
+            disabled: true
+          - id: pair_6367c359ed184047bff421dcb0195e8c
+            name: UserName
+            value: <username>
+            description: ""
+            disabled: true
+          - id: pair_50e4696baf0e4458af43b870ec1df18a
+            name: Secret
+            value: 1Bn*x7$D~iW5G@0j9Ka#M~3zd
+            description: ""
+            disabled: true
+        headers:
+          - name: Content-Type
+            value: application/json
+            id: pair_41a4784fd3ce471788e0d9f31ff8df50
+            disabled: false
+          - name: User-Agent
+            value: insomnia/11.3.0
+            id: pair_0726cc6132f644f6bd5877a4ec53605c
+            disabled: false
+          - id: pair_97ccab25342848d1887563fbbd76bc92
+            name: Username
+            value: <user>@<domain>
+            description: ""
+            disabled: false
+          - id: pair_fe5599ec81254570892cb6d9ebc9d7b6
+            name: Secret
+            value: <secret>
+            description: ""
+            disabled: false
+          - id: pair_4e966d7ccf0a4b6f9499156631bbbc21
+            name: APIIntegrationcode
+            value: <code>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true

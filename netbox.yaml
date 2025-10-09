@@ -1,0 +1,556 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1752590611881
+  modified: 1752590611881
+  description: ""
+collection:
+  - name: Netbox
+    meta:
+      id: fld_e0b12d605aff454fb96e414e452a610a
+      created: 1757166567677
+      modified: 1759933196079
+      sortKey: -1757166567677
+      description: ""
+    children:
+      - url: https://netbox/api/tenancy/tenants/
+        name: Get Tenants
+        meta:
+          id: req_a5b1bb7becd74cf3a91347a17e9edc0c
+          created: 1756522422712
+          modified: 1759933219589
+          isPrivate: false
+          description: ""
+          sortKey: -1757166595662
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/virtualization/virtual-machines/
+        name: Get Virtual Machines
+        meta:
+          id: req_3c0e2dce41af472eb737aca18a17ad9a
+          created: 1757177604128
+          modified: 1759933238766
+          isPrivate: false
+          description: ""
+          sortKey: -1756265003486
+        method: GET
+        parameters:
+          - id: pair_b18f812da5cf43618e6c6fb6d619714c
+            name: name
+            value: IG-DC01
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/virtualization/interfaces
+        name: Get VM Interfaces
+        meta:
+          id: req_b9c4b6f3e433496ebf4c5527bba956f8
+          created: 1757177805284
+          modified: 1759933260477
+          isPrivate: false
+          description: ""
+          sortKey: -1755814207398
+        method: GET
+        parameters:
+          - id: pair_24912e934cbe4e488a6c400a81517fd9
+            name: virtual_machine_id
+            value: "58"
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/virtualization/virtual-machines/
+        name: Add Virtual Machine
+        meta:
+          id: req_fd615f219f8a4e60a4727832a968f818
+          created: 1757194892796
+          modified: 1759933242352
+          isPrivate: false
+          description: ""
+          sortKey: -1756039605442
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "test",
+            	"site": 1,
+            	"tenant": 1
+            	
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+            id: pair_1aebfcb6ee1a4fd08cf7650bc94c5ddc
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/dcim/sites
+        name: Get Sites
+        meta:
+          id: req_3d1b1c5fcbd246ccbb4fc6b956310168
+          created: 1757195106578
+          modified: 1759933232810
+          isPrivate: false
+          description: ""
+          sortKey: -1756715799574
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/virtualization/interfaces/44/
+        name: Mod VM Interface
+        meta:
+          id: req_175545dfa17046f6909b5e473df8f90d
+          created: 1757195874181
+          modified: 1759933244348
+          isPrivate: false
+          description: ""
+          sortKey: -1755926906420
+        method: PATCH
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "primary_mac_address": 29,
+            	"name": "Network Adaptor"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+            id: pair_9ff71474ffe54f3bb87b59d2450e2606
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/ipam/ip-addresses/
+        name: Get IP addresses
+        meta:
+          id: req_f018246625bc4f9e8a2ea98fe70c39d2
+          created: 1757274836674
+          modified: 1759933264753
+          isPrivate: false
+          description: ""
+          sortKey: -1755588809354
+        method: GET
+        parameters:
+          - id: pair_24912e934cbe4e488a6c400a81517fd9
+            name: address
+            value: 10.10.10.52
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/ipam/ip-addresses/
+        name: Add IP address
+        meta:
+          id: req_0c9c2c5a0e7a431b8998031c72cb7228
+          created: 1757274898787
+          modified: 1759933250405
+          isPrivate: false
+          description: ""
+          sortKey: -1755870556909
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"address": "10.10.10.1/24",
+            	"tenant": 1,
+            	"assigned_object_type": "virtualization.vminterface",
+            	"assigned_object_id": 3
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+            id: pair_3b074f775ad1499c8f14ff462cb085fb
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/dcim/mac-addresses
+        name: Get MAC addresses
+        meta:
+          id: req_10f5cb143c3b4fd892b220b9117440de
+          created: 1757280934056
+          modified: 1759933274152
+          isPrivate: false
+          description: ""
+          sortKey: -1755476110332
+        method: GET
+        parameters:
+          - id: pair_24912e934cbe4e488a6c400a81517fd9
+            name: virtual_machine_id
+            value: "3"
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/dcim/mac-addresses/
+        name: Add MAC address
+        meta:
+          id: req_ed1f67d2aedf49f1bd29ce75a22ee4f4
+          created: 1757281206062
+          modified: 1759933254217
+          isPrivate: false
+          description: ""
+          sortKey: -1755842382153.5
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"mac_address": "00:00:00:00:00:00",
+            	"tenant": 1,
+            	"assigned_object_type": "virtualization.vminterface",
+            	"assigned_object_id": 3
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+            id: pair_99a2b3c0846c44e6aeac4edf5512dfcd
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/ipam/prefixes
+        name: Get Prefixes
+        meta:
+          id: req_060291f9a83a4607bac3e50a3196e7d3
+          created: 1757285915129
+          modified: 1759933237009
+          isPrivate: false
+          description: ""
+          sortKey: -1756490401530
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/virtualization/virtual-machines/60/
+        name: Mod VM
+        meta:
+          id: req_8c602d9b326c41e0b9c6bdd23ba962e8
+          created: 1757340817901
+          modified: 1759933247654
+          isPrivate: false
+          description: ""
+          sortKey: -1755898731664.5
+        method: PATCH
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"id": 60,
+              "primary_ip4": 59,
+            	"name": "west07",
+            	"site": 2
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+            id: pair_13ed7a943b354fb195482544564cf3d6
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/dcim/devices/
+        name: Get Devices
+        meta:
+          id: req_94a67ac13eec4e5ba2412dbbde41170d
+          created: 1757457928025
+          modified: 1759933400451
+          isPrivate: false
+          description: ""
+          sortKey: -1756152304464
+        method: GET
+        parameters:
+          - id: pair_b18f812da5cf43618e6c6fb6d619714c
+            name: name
+            value: ""
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/dcim/interfaces/
+        name: Get Device Interfaces
+        meta:
+          id: req_be5477ef3a454c8a972bf51b1517ae8e
+          created: 1757463876708
+          modified: 1759933262704
+          isPrivate: false
+          description: ""
+          sortKey: -1755701508376
+        method: GET
+        parameters:
+          - id: pair_24912e934cbe4e488a6c400a81517fd9
+            name: virtual_machine_id
+            value: "58"
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://netbox/api/ipam/vrfs
+        name: Get VRFs
+        meta:
+          id: req_c4b44f7c040f4b06aff0690209f110eb
+          created: 1757645123645
+          modified: 1759933269950
+          isPrivate: false
+          description: ""
+          sortKey: -1755532459843
+        method: GET
+        parameters:
+          - id: pair_24912e934cbe4e488a6c400a81517fd9
+            name: address
+            value: 10.10.10.52
+            description: ""
+            disabled: true
+          - id: pair_ae18d2e28cab4fbeb612a9abcbff0f6c
+            name: tenant_id
+            value: "17"
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/11.5.0
+            id: pair_fe7fa98991344a6abe1accc7c16a507e
+          - id: pair_88cfa1a8c96244b3b76dff3efed97b0a
+            name: Authorization
+            value: Token Token <token>
+            description: ""
+            disabled: false
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
