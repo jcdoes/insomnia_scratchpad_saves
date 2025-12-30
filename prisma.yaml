@@ -1,0 +1,483 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1732660396892
+  modified: 1732660396892
+  description: ""
+collection:
+    children:
+      - url: https://prisma-tenant-fqdn/api/v34.00/images
+        name: Prisma Images
+        meta:
+          id: req_bb438a17be1c467a962afda485c70d1b
+          created: 1742323065677
+          modified: 1760730952325
+          isPrivate: false
+          description: ""
+          sortKey: -1742323065677
+        method: GET
+        parameters:
+          - name: id
+            value: "ID of Image"
+            description: ""
+            disabled: true
+          - name: limit
+            value: "100"
+            description: ""
+            disabled: true
+          - name: offset
+            value: "0"
+            description: ""
+            disabled: true
+          - name: name
+            value: foo.bar/security/secfusion_api:0.5
+            description: ""
+            disabled: true
+          - name: search
+            value: "ID of Image"
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prisma-tenant-fqdn/api/v1/stats/vulnerabilities
+        name: Prisma Vulnerabilities
+        meta:
+          id: req_4cf74f5f7a3d4f589637df5f17ff746e
+          created: 1742392640327
+          modified: 1753303920741
+          isPrivate: false
+          description: ""
+          sortKey: -1739648244258
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://api4.prismacloud.io/api/v4/inventory
+        name: Prisma Inventory
+        meta:
+          id: req_a94dfb5176a8417084aeb247288add66
+          created: 1742394336920
+          modified: 1767108321129
+          isPrivate: false
+          description: ""
+          sortKey: -1738310833548.5
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prisma-tenant-fqdn/api/v1/containers
+        name: Prisma Containers
+        meta:
+          id: req_953476c075f94440bd60cc01be5bbe1c
+          created: 1742394659866
+          modified: 1761572587447
+          isPrivate: false
+          description: ""
+          sortKey: -1740985654967.5
+        method: GET
+        parameters:
+          - name: limit
+            value: "100"
+            description: ""
+            disabled: true
+          - name: offset
+            value: "0"
+            description: ""
+            disabled: true
+          - name: search
+            value: "ID of Image"
+            description: ""
+            disabled: true
+          - name: image
+            value: illumio-webhook:8
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+        name: Prisma Radar
+        meta:
+          id: req_b55d94198760417cba62ebb05762875d
+          created: 1754581435961
+          modified: 1757946178933
+          isPrivate: false
+          description: ""
+          sortKey: -1740316949612.75
+        method: GET
+        parameters:
+          - name: limit
+            value: "1000"
+            description: ""
+            disabled: false
+          - name: offset
+            value: ""
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prisma-tenant-fqdn/api/v1/settings/registry
+        name: Prisma Registries Settings
+        meta:
+          id: req_771028aedc6042bd83b6fc45d98d59f8
+          created: 1754792457665
+          modified: 1759264415137
+          isPrivate: false
+          description: ""
+          sortKey: -1739982596935.375
+        method: GET
+        parameters:
+          - name: limit
+            value: "100000"
+            description: ""
+            disabled: true
+          - name: offset
+            value: "0"
+            description: ""
+            disabled: true
+          - name: fields
+            value: labels
+            description: ""
+            disabled: true
+          - name: registry
+            value: "Registry Name"
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prisma-tenant-fqdn/api/v1/registry
+        name: Prisma Registry Images
+        meta:
+          id: req_9d8512f9ec9f4673a92b77ea9e9dc727
+          created: 1755890815487
+          modified: 1767108276755
+          isPrivate: false
+          description: ""
+          sortKey: -1741988712999.625
+        method: GET
+        parameters:
+          - name: id
+            value: "ID of Image"
+            description: ""
+            disabled: true
+          - name: limit
+            value: "100"
+            description: ""
+            disabled: true
+          - name: offset
+            value: "100"
+            description: ""
+            disabled: true
+          - name: search
+            value: secfusion_api
+            description: ""
+            disabled: false
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prisma-tenant-fqdn/api/v1/profiles/container
+        name: Prisma Container Profiles
+        meta:
+          id: req_c4b85d3658094e55b72e0ff5dca59dfb
+          created: 1757509731702
+          modified: 1767108295860
+          isPrivate: false
+          description: ""
+          sortKey: -1740651302290.125
+        method: GET
+        parameters:
+          - name: limit
+            value: "100"
+            description: ""
+            disabled: true
+          - name: offset
+            value: "0"
+            description: ""
+            disabled: true
+          - name: imageID
+            value: "ID of Image"
+            description: ""
+            disabled: true
+          - name: image
+            value: foo.bar/security/secfusion_api:0.5
+            description: ""
+            disabled: true
+          - name: search
+            value: "ID of Image"
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prisma-tenant-fqdn/api/v1/cloud/discovery/entities
+        name: Prisma Entities
+        meta:
+          id: req_87b37a984cce43ab929b2b04efc1df77
+          created: 1757959190092
+          modified: 1757959223953
+          isPrivate: false
+          description: ""
+          sortKey: -1742155889338.3125
+        method: GET
+        parameters:
+          - name: _id
+            value: "ID of Image"
+            description: ""
+            disabled: true
+          - name: limit
+            value: "100"
+            description: ""
+            disabled: false
+          - name: offset
+            value: "100"
+            description: ""
+            disabled: false
+          - name: name
+            value: foo.bar/security/secfusion_redis:0.3
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prisma-tenant-fqdn/api/v1/collections
+        name: Prisma Collections
+        meta:
+          id: req_e7526044e3fb48579f3c5b55f2ad2328
+          created: 1758050474851
+          modified: 1758050572110
+          isPrivate: false
+          description: ""
+          sortKey: -1742239477507.6562
+        method: GET
+        parameters:
+          - name: id
+            value: "ID of Image"
+            description: ""
+            disabled: true
+          - name: limit
+            value: "10000000000"
+            description: ""
+            disabled: true
+          - name: offset
+            value: "0"
+            description: ""
+            disabled: true
+          - name: name
+            value: foo.bar/devops/upchk-server:0.1
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prisma-tenant-fqdn/api/v34.01/registry
+        name: Prisma Registies
+        meta:
+          id: req_16253bcbfeb24698b08061542a6c6aff
+          created: 1758209829114
+          modified: 1761674210176
+          isPrivate: false
+          description: ""
+          sortKey: -1739815420596.6875
+        method: GET
+        parameters:
+          - name: limit
+            value: "100"
+            description: ""
+            disabled: false
+          - name: offset
+            value: "0"
+            description: ""
+            disabled: false
+          - name: registry
+            value: "Registry Name"
+            description: ""
+            disabled: false
+          - name: _id
+            value: tw_chjd0ugnfejmsarogrqvffi0pzuuzpwe/twistlock/defender:0.3
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prisma-tenant-fqdn/api/v34.02/authenticate
+        name: Login
+        meta:
+          id: req_a4635c6cca044205b0d05b337b11859b
+          created: 1759165798897
+          modified: 1762521680968
+          isPrivate: false
+          description: ""
+          sortKey: -1759165798897
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"username": "",
+            	"password": ""
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.6.1
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prisma-tenant-fqdn/api/v1/defenders
+        name: Prisma Defenders
+        meta:
+          id: req_21582e0a15e44569bd46e6afae0d5bd7
+          created: 1759241088398
+          modified: 1759702885273
+          isPrivate: false
+          description: ""
+          sortKey: -1742197683422.9844
+        method: GET
+        parameters:
+          - name: id
+            value: "ID of Image"
+            description: ""
+            disabled: true
+          - name: limit
+            value: "10000000000"
+            description: ""
+            disabled: true
+          - name: offset
+            value: "0"
+            description: ""
+            disabled: true
+          - name: name
+            value: foo.bar/devops/upchk-server:0.1
+            description: ""
+            disabled: true
+        headers:
+          - name: User-Agent
+            value: insomnia/10.3.0
+        authentication:
+          type: bearer
+          token: ""
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1732660407531
+    modified: 1732660407531
+    isPrivate: false

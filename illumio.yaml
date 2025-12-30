@@ -1,0 +1,291 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1732660396892
+  modified: 1732660396892
+  description: ""
+collection:
+  - name: Illumio
+    meta:
+      id: fld_2684cecea70c4f19a9c83c91c2edd9c3
+      created: 1735326833868
+      modified: 1767112263973
+      sortKey: -1735326833868
+      description: ""
+    children:
+      - url: https://scp.illum.io/api/v2/orgs/3801148/vens?ven_type=containerized
+        name: Containerized VENs
+        meta:
+          id: req_2a45930949ad46a59d942380c43dac88
+          created: 1735326868992
+          modified: 1735331383187
+          isPrivate: false
+          description: ""
+          sortKey: -1735326868992
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.2.0
+        authentication:
+          type: basic
+          useISO88591: false
+          username: ""
+          password: ""
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://scp.illum.io/api/v2/orgs/3801148/container_clusters/c7747396-62d0-4697-aea2-d35d403c3e7f
+        name: Container Clusters
+        meta:
+          id: req_9485aa90d1d84a198759804ad614a202
+          created: 1735331342751
+          modified: 1735334703128
+          isPrivate: false
+          description: ""
+          sortKey: -1735326865413
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.2.0
+        authentication:
+          type: basic
+          useISO88591: false
+          username: ""
+          password: ""
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://scp.illum.io/api/v2/orgs/3801148/sec_policy/draft/rule_sets/16325548649225024/sec_rules/16325548649225024
+        name: Mod Illumio Rule
+        meta:
+          id: req_6cb955420b4f4e45bf93eb6fab37431e
+          created: 1736866323746
+          modified: 1746651254983
+          isPrivate: false
+          description: ""
+          sortKey: -1735326867202.5
+        method: PUT
+        body:
+          mimeType: application/json
+          text: >-
+            {
+                "enabled": true, 
+                    "ingress_services": [{
+                        "href": "/orgs/3801148/sec_policy/draft/services/16325548649231787", "name": ""
+                        }], 
+                    "consumers": [{
+                        "label_group": {
+                            "href": "/orgs/3801148/sec_policy/draft/label_groups/8784e94f-bb4f-4444-8c1c-4ff2d22e06ba"
+                        }, 
+                        "exclusion": false
+                    },
+                    {
+                        "label": {
+                            "href": "/orgs/3801148/labels/16325548649231443", 
+                            "key": "role", 
+                            "value": ""
+                        }, 
+                        "exclusion": false
+                    },
+                    {
+                        "label": {
+                            "href": "/orgs/3801148/labels/16325548649231590", 
+                            "key": "app", 
+                            "value": ""
+                        },
+                         "exclusion": false
+                    }], 
+                    "providers": [{
+                        "ip_list": {
+                            "href": "/orgs/3801148/sec_policy/draft/ip_lists/16325548649222454"
+                        }
+                    }], 
+                    "resolve_labels_as": {
+                        "providers": [
+                            "workloads"
+                        ], 
+                        "consumers": [
+                            "workloads"
+                        ]
+                }, "unscoped_consumers": true
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/10.2.0
+        authentication:
+          type: basic
+          useISO88591: false
+          username: ""
+          password: ""
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://scp.illum.io/api/v2/orgs/3801148/container_clusters/1c9769a4-3799-44d9-b680-a4e3e24cb952/container_workload_profiles
+        name: Containerized Workload
+        meta:
+          id: req_a661f8c64dca493f85fe8ad72ebfc9fc
+          created: 1738690781516
+          modified: 1738690825243
+          isPrivate: false
+          description: ""
+          sortKey: -1735326868097.25
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.2.0
+        authentication:
+          type: basic
+          useISO88591: false
+          username: ""
+          password: ""
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://scp.illum.io/api/v2/orgs/3801148/sec_policy/draft/rule_sets/16325548649224424/sec_rules
+        name: Policies
+        meta:
+          id: req_987813186fd84166bb354c2a6ae3dc15
+          created: 1743098258341
+          modified: 1743108213702
+          isPrivate: false
+          description: ""
+          sortKey: -1735326867649.875
+        method: POST
+        body:
+          mimeType: application/json
+          text: >-
+            {
+            	"enabled": true,
+            	"ingress_services": [
+            		{"href": "/orgs/3801148/sec_policy/10207/services/16325548649231839"}, 
+            		{"href": "/orgs/3801148/sec_policy/10207/services/16325548649231811"}, 
+            		{"href": "/orgs/3801148/sec_policy/10207/services/16325548649240699"}, 
+            		{"href": "/orgs/3801148/sec_policy/10207/services/16325548649232023"}
+            	],
+            	"consumers": [
+            		{"label": {"href": "/orgs/3801148/labels/16325548649230139"}, "exclusion": false}, 
+            		{"label": {"href": "/orgs/3801148/labels/16325548649230140"}, "exclusion": false}, 
+            		{"label": {"href": "/orgs/3801148/labels/16325548649230251"}, "exclusion": false}
+            	],
+            	"providers": [
+            		{"label": {"href": "/orgs/3801148/labels/16325548649230741"}, "exclusion": false}, 
+            		{"label": {"href": "/orgs/3801148/labels/16325548649231443"}, "exclusion": false}, 
+            		{"label": {"href": "/orgs/3801148/labels/16325548649231312"}, "exclusion": false}
+            	],
+            	"resolve_labels_as": {
+            			"providers": [
+            				"workloads"
+            			],
+            			"consumers": [
+            				"workloads"
+            			]
+            		},
+            	"unscoped_consumers": true
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        authentication:
+          type: basic
+          useISO88591: false
+          username: ""
+          password: ""
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://scp.illum.io/api/v2/orgs/3801148/container_clusters/f0d466f8-80d5-4c71-a331-bac3ee02bbad
+        name: Policies GET
+        meta:
+          id: req_dbb317fe392d4830885240f6cf0bf5a3
+          created: 1743107228296
+          modified: 1749062822069
+          isPrivate: false
+          description: ""
+          sortKey: -1735326867426.1875
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.2.0
+            disabled: true
+        authentication:
+          type: basic
+          useISO88591: false
+          username: ""
+          password: ""
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://scp.illum.io/api/v2/orgs/3801148/labels?max_results=10000&usage=true&includeDeleted=false&key=app
+        name: Labels
+        meta:
+          id: req_9d98549ad09343c4adc9636c324b2a60
+          created: 1751485834768
+          modified: 1751550234722
+          isPrivate: false
+          description: ""
+          sortKey: -1735326868544.625
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/10.2.0
+        authentication:
+          type: basic
+          useISO88591: false
+          username: ""
+          password: ""
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1732660407531
+    modified: 1732660407531
+    isPrivate: false

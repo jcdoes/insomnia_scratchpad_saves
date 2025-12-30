@@ -1,0 +1,159 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1732660396892
+  modified: 1732660396892
+  description: ""
+collection:
+  - name: OpenShift
+    meta:
+      id: fld_90b6c128db7a4968a5fb3097fe061fcf
+      created: 1736432035565
+      modified: 1762523433738
+      sortKey: -1736432035565
+      description: ""
+    children:
+      - url: https://oauth-openshift.apps.foo.bar/oauth/authorize?response_type=token&client_id=openshift-challenging-client
+        name: Get Token
+        meta:
+          id: req_10dce924c78648eb9f0e747b6cb41a17
+          created: 1735680514611
+          modified: 1736432040413
+          isPrivate: false
+          description: ""
+          sortKey: -1736432040377
+        method: POST
+        authentication:
+          type: basic
+          useISO88591: false
+          username: ""
+          password: ""
+          disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: off
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://api.foo.bar:6443/api/v1/namespaces
+        name: Get Namespaces
+        meta:
+          id: req_a4d6271d7e36444ead5fe9ea2a493af2
+          created: 1735684108200
+          modified: 1736432056150
+          isPrivate: false
+          description: ""
+          sortKey: -1736432040477
+        method: GET
+        authentication:
+          type: bearer
+          token: sha256~
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: off
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://api.foo.bar:6443/apis/apps/v1/namespaces/illumio-system/replicasets
+        name: Get ReplicaSet
+        meta:
+          id: req_21451652324c49dea5fa659fc3228389
+          created: 1736432067174
+          modified: 1736432271847
+          isPrivate: false
+          description: ""
+          sortKey: -1736432040427
+        method: GET
+        authentication:
+          type: bearer
+          token: sha256~
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: off
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://api.foo.bar:6443/apis/apps/v1/illumio-system
+        name: Get Deployment
+        meta:
+          id: req_80e1b7499b5b4de0b96abc03f115337b
+          created: 1736434639974
+          modified: 1737990541478
+          isPrivate: false
+          description: ""
+          sortKey: -1736432040402
+        method: GET
+        authentication:
+          type: bearer
+          token: sha256~
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: off
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://api.dc1-gp0-np.hban.us:6443/api/v1/namespaces/aqua/pods
+        name: Get Pods
+        meta:
+          id: req_eff6ef8b612d45e38f552b1aecc5d1a8
+          created: 1736441494281
+          modified: 1760378871089
+          isPrivate: false
+          description: ""
+          sortKey: -1736432040395.75
+        method: GET
+        authentication:
+          type: bearer
+          token: sha256~
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: off
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://prometheus-k8s-openshift-monitoring.apps.foo.bar/api/v1/query
+        name: Get Metrics
+        meta:
+          id: req_79c1cbd6e0fb46629d0fe0939672f5b7
+          created: 1736455736661
+          modified: 1736517738238
+          isPrivate: false
+          description: ""
+          sortKey: -1736432040398.875
+        method: GET
+        parameters:
+          - name: query
+            value: container_memory_usage_bytes{namespace="namespace"}
+            description: ""
+            disabled: false
+        authentication:
+          type: bearer
+          disabled: false
+          token: sha256~
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: off
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1732660407531
+    modified: 1732660407531
+    isPrivate: false
